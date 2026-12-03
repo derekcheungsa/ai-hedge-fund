@@ -1,7 +1,17 @@
 {
   "permissions": {
     "allow": [
+      "Bash",
+      "Read",
+      "Write",
+      "Edit",
+      "Glob",
+      "Grep",
+      "WebSearch",
       "mcp__Upstash__box_exec",
+      "mcp__Upstash__blob_upload_url",
+      "mcp__Upstash__blob_download_url",
+      "mcp__Upstash__blob_bucket",
       "mcp__Firecrawl__firecrawl_search",
       "mcp__Firecrawl__firecrawl_scrape",
       "mcp__Firecrawl__firecrawl_find_tools",
@@ -10,8 +20,7 @@
       "mcp__Firecrawl__firecrawl_research_search_papers",
       "mcp__Firecrawl__firecrawl_research_read_paper",
       "mcp__Firecrawl__firecrawl_research_inspect_paper",
-      "mcp__Firecrawl__firecrawl_research_related_papers",
-      "WebSearch"
+      "mcp__Firecrawl__firecrawl_research_related_papers"
     ]
   }
 }
