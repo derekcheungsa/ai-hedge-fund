@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__Upstash__box_exec",
+      "mcp__Firecrawl__firecrawl_search",
+      "mcp__Firecrawl__firecrawl_scrape",
+      "mcp__Firecrawl__firecrawl_find_tools",
+      "mcp__Firecrawl__alexandria_library_search",
+      "mcp__Firecrawl__alexandria_library_read",
+      "mcp__Firecrawl__firecrawl_research_search_papers",
+      "mcp__Firecrawl__firecrawl_research_read_paper",
+      "mcp__Firecrawl__firecrawl_research_inspect_paper",
+      "mcp__Firecrawl__firecrawl_research_related_papers",
+      "WebSearch"
+    ]
+  }
+}
