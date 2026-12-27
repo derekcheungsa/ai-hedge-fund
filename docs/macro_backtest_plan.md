@@ -51,3 +51,39 @@ Both must hold for the lights to control position size. Lower drawdown alone is 
 - The lights were picked by someone who already knew this history, so even the final check is
   not truly unseen.
 - RSP began in 2003, so the full test covers few recessions.
+
+# Elevated version (added before any test was run)
+
+Macro sets the size of bets and never vetoes another agent. Every agent is graded against a simple
+stand-in for its style, and gains influence only by beating it. Until there are enough graded calls,
+all agents count equally.
+
+| Agent | Stand-in |
+|---|---|
+| Warren | Quality ETF (SPHQ) |
+| Peter | Growth at a reasonable price ETF (to be chosen) |
+| Stanley | The plain four-light rule |
+| Bill, Howard | SPY, until something closer is found |
+
+## Test 1: does macro help set size?
+
+Two versions, both judged by the pass mark above.
+
+| Lights on | A. Full switch, in SPY | B. Gentle, in SPY |
+|---|---|---|
+| 0-1 | 0% | 50% |
+| 2 | 50% | 75% |
+| 3-4 | 100% | 100% |
+
+## Test 2: do the lights say anything about next month?
+
+Compare SPY's return over cash in the month after good readings (3-4 lights) and bad readings (0-1).
+
+## Test 3: do investing styles behave differently?
+
+- Styles: quality (SPHQ, from December 2005), growth (IWF), value (IWD).
+- Measure: the style's return minus SPY's, over the month after each reading, good against bad.
+- Pass for a style: two-sided permutation p-value below 0.05 / 3, and the same direction in the
+  development and final check periods.
+- If no style passes, drop the idea that macro shows which agent to trust. Keep the scorecard and stand-ins.
+- SPHQ changed its index over the years, so it is an imperfect record of "quality".
