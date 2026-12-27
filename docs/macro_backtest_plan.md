@@ -1,5 +1,7 @@
 # Macro reading: rules and pass mark
 
+Result: failed. See [macro_backtest_results.md](macro_backtest_results.md). The rules below are unchanged since before the test.
+
 Written before any price history was loaded. Do not edit the rules to fit the results;
 record later variants separately and label them as exploratory.
 
